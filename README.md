@@ -62,7 +62,7 @@ Configured Network Licensing in Ansys Licensing Settings using the institution-p
 
 The **Features In Use** view returned license usage entries, confirming communication with the license service.
 
-![License feature usage](figures/01-license-verification.png)
+![License verification](01-license-verification.png)
 
 *Figure 1. License feature usage output (cropped to omit server identifiers).*
 
@@ -77,17 +77,17 @@ The **Features In Use** view returned license usage entries, confirming communic
 | Local four-process startup | Pass (startup) | Launched with four configured processes; GUI and console prompt returned; Intel MPI selected |
 | CFD calculation / mesh validation | Not tested | No case or mesh loaded |
 
-![Fluent interface after initial startup](figures/02-single-process.png)
+![Fluent interface after initial startup](02-single-process.png)
 
 *Figure 2. Fluent 2026 R1 solution interface following single-process startup.*
 
 The second launch used four solver processes, default interconnect and MPI selection, and local shared-memory mode. Double precision was disabled for both startup tests to keep the configuration simple.
 
-![Parallel settings](figures/03-parallel-settings.png)
+![Parallel settings](03-parallel-settings.png)
 
 *Figure 3. Local parallel communication configuration.*
 
-![Parallel launch](figures/04-parallel-startup.png)
+![Parallel launch](04-parallel-startup.png)
 
 *Figure 4. Fluent interface following the four-process launch. The complete process roster was not captured in the published figure.*
 
